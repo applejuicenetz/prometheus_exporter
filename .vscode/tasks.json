@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "applejuice2prometheus",
+      "type": "shell",
+      "command": "docker build -t applejuicenet/applejuice_exporter:dev -f Dockerfile . && docker run --rm --name applejuice2prometheus --env-file .env -p 8383:80 applejuicenet/applejuice_exporter:dev",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
